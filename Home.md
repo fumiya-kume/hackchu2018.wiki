@@ -9,3 +9,7 @@
 
 ## 注意
 基本的にPUSH=デプロイなので、開発には注意しましょう。
+
+## 発表の音声
+
+https://www.dropbox.com/s/kbqmkxjsifc6gn1/ハッカチュー.m4a?dl=0
