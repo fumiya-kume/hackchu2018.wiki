@@ -7,8 +7,12 @@
 ## 動作確認用ページ
 [https://hackchu2018.azurewebsites.net/](https://hackchu2018.azurewebsites.net/)
 
-## 注意
+## 諸注意
 基本的にPUSH=デプロイなので、開発には注意しましょう。
+
+ソースを触るときはまずPULLしましょう
+
+できれば共同開発者にソース変更の相談をしましょう
 
 ## 音声開発関連
 ### 発表の音声
