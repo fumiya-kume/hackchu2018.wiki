@@ -6,6 +6,8 @@
 
 ## 動作確認用ページ
 [https://hackchu2018.azurewebsites.net/](https://hackchu2018.azurewebsites.net/)
+パラメタ管理画面
+[https://hackchu2018.azurewebsites.net/admin.html](https://hackchu2018.azurewebsites.net/admin.html)
 
 ## 諸注意
 基本的にPUSH=デプロイなので、開発には注意しましょう。
