@@ -35,5 +35,10 @@ https://vuetifyjs.com/en/components/buttons
 ## IoT開発関連
 
 Milkcocoa 捨てアド
+https://mlkcca.com/edit/
 ID:m0080924980@dqnwara.com
 PW:testtest
+
+20デバイスで終わったので､新規作成↓
+m0689001268@dqnwara.com
+testtest
